@@ -1,0 +1,10 @@
+test_create (test_app.Tests.test_create) ... ok
+test_invalid_name (test_app.Tests.test_invalid_name) ... ok
+test_read (test_app.Tests.test_read) ... ok
+test_read_isolation (test_app.Tests.test_read_isolation) ... ok
+test_unauthorized (test_app.Tests.test_unauthorized) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
